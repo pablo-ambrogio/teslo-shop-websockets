@@ -7,7 +7,7 @@
 
 
 1. Clonar el proyecto.
-2. Ejecutar ```npm run install```.
+2. Ejecutar ```npm install```.
 3. Clonar el archivo ```.env.template``` y renombrarlo a ```.env```.
 4. Cambiar las variables de entorno.
 5. Levantar la base de datos 
