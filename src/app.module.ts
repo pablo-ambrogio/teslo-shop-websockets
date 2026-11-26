@@ -10,6 +10,7 @@ import { CommonModule } from './common/common.module.js';
 import { SeedModule } from './seed/seed.module.js';
 import { FilesModule } from './files/files.module.js';
 import { AuthModule } from './auth/auth.module.js';
+import { MessagesWsModule } from './messages-ws/messages-ws.module.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -43,7 +44,8 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     CommonModule,
     SeedModule,
     FilesModule,
-    AuthModule
+    AuthModule,
+    MessagesWsModule
   ],
   controllers: [],
   providers: [],
